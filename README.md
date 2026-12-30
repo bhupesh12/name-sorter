@@ -1,5 +1,7 @@
 # Name Sorter
 
+[![Build status](https://ci.appveyor.com/api/projects/status/ej2yaor7990qts65/branch/master?svg=true)](https://ci.appveyor.com/project/bhupesh12/name-sorter/branch/master)
+
 Sorts names by last name, then by given names (1 to 3). Requires the .NET 10 SDK.
 
 ## Run
