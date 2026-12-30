@@ -1,0 +1,6 @@
+version: 1.0.{build}
+image: Visual Studio 2026
+build_script:
+  - dotnet build name-sorter.slnx --configuration Release
+test_script:
+  - dotnet test name-sorter.slnx --configuration Release --no-build
